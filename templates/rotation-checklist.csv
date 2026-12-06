@@ -1,0 +1,7 @@
+prioridade,variavel_ou_segredo,tipo,ambiente,sistema_dono,responsavel,revogado_em,nova_emitida_em,consumidores_atualizados,servicos_reiniciados,logs_verificados_de,logs_verificados_ate,uso_indevido_encontrado,status,observacoes
+1-nuvem,AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY,Credencial de nuvem,producao,Infra,Nome Responsável,,,,,,,,pendente,
+2-financeiro,PAYMENT_API_KEY,Gateway de pagamento,producao,Financeiro,Nome Responsável,,,,,,,,pendente,
+3-banco,DATABASE_URL,Banco de dados,producao,Backend,Nome Responsável,,,,,,,,pendente,
+4-api-paga,LLM_API_KEY,API de LLM,producao,Produto,Nome Responsável,,,,,,,,pendente,Definir limite de gasto
+5-assinatura,JWT_SECRET,Segredo de assinatura,producao,Backend,Nome Responsável,,,,,,,,pendente,Rotação invalida sessões
+6-generico,SMTP_PASSWORD,E-mail,desenvolvimento,Backend,Nome Responsável,,,,,,,,pendente,
